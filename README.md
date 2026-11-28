@@ -53,7 +53,7 @@ The full Lending Club dataset contains **2.2M+ rows and 150+ columns** (~5 GB in
 
 ## How to Run in Google Colab
 
-1. Download the **Lending Club Loan Dataset** (`accepted_2007_to_2018Q4.csv`) from Kaggle and place it in your Google Drive. *(Note: The raw CSV is excluded from this repository due to GitHub's file size limit.)*
+1. Download the **Lending Club Loan Dataset** (`accepted_2007_to_2018Q4.csv`) from Kaggle (https://www.kaggle.com/datasets/wordsforthewise/lending-club?select=rejected_2007_to_2018Q4.csv.gz) and place it in your Google Drive. *(Note: The raw CSV is excluded from this repository due to GitHub's file size limit.)*
 2. Open `ML_Projects_[F23_0198].ipynb` in **Google Colab**.
 3. Install the optional dependencies in a cell:
    ```bash
